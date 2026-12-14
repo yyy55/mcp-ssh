@@ -13,7 +13,7 @@ mcp-ssh/
 │   ├── ssh-client.ts    # 单连接、主机密钥校验、命令与 SFTP
 │   └── tools.ts         # 5 个 MCP 工具与 Zod 参数校验
 ├── .cursor/
-│   └── mcp.json         # 含登录密码，已加入 .gitignore
+│   └── mcp.json         # 含登录密码
 ├── package.json
 ├── tsconfig.json
 ├── .gitignore
